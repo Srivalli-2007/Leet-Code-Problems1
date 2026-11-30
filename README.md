@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0033-search-in-rotated-sorted-array) |
+| [0075-sort-colors](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0075-sort-colors) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0239-sliding-window-maximum](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0239-sliding-window-maximum) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0392-is-subsequence) |
@@ -95,4 +97,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0239-sliding-window-maximum) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
