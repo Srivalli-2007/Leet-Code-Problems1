@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0239-sliding-window-maximum](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0239-sliding-window-maximum) |
+| [0560-subarray-sum-equals-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0704-binary-search) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0202-happy-number](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0202-happy-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0560-subarray-sum-equals-k) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Math
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0560-subarray-sum-equals-k) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Queue
 |  |
