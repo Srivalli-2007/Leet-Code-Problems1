@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0560-subarray-sum-equals-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/0560-subarray-sum-equals-k) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Math
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Srivalli-2007/Leet-Code-Problems1/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Counting
 |  |
 | ------- |
